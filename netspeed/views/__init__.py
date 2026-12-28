@@ -1,0 +1,1 @@
+"""Application page views for NetSpeed Monitor."""

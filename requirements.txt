@@ -1,0 +1,7 @@
+PySide6-Essentials>=6.7.0
+pyqtgraph>=0.13.7
+psutil>=6.0.0
+pillow>=10.4.0
+numpy>=1.26.0
+pyinstaller>=6.10.0
+pytest>=8.3.0
